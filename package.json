@@ -1,12 +1,20 @@
 {
   "name": "practice-cli",
-  "version": "1.0.0",
+  "version": "0.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "bin": {
+    "practice": "./dist/index.js"
+  },
   "scripts": {
+    "dev": "tsc -w",
+    "build": "tsc -w",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
 }
